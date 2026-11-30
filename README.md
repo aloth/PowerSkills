@@ -1,4 +1,4 @@
-# PowerSkills
+# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> PowerSkills
 
 [![CI](https://github.com/aloth/PowerSkills/actions/workflows/ci.yml/badge.svg)](https://github.com/aloth/PowerSkills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/aloth/PowerSkills)](https://github.com/aloth/PowerSkills/blob/main/LICENSE)
@@ -204,4 +204,4 @@ If you use PowerSkills in your work, please cite it. GitHub's "Cite this reposit
 
 ## License
 
-MIT
+MIT. Project name and brand assets: [All Rights Reserved](docs/assets/LICENSE.md).

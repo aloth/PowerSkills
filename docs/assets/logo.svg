@@ -1,0 +1,15 @@
+<!-- Copyright (c) 2026 Alexander Loth. All Rights Reserved. See LICENSE.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="powerskills-bg" x1="4" y1="6" x2="60" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#powerskills-bg)"/>
+  <rect x="16" y="16" width="14" height="14" rx="3.5" fill="#ffffff" fill-opacity="0.94"/>
+  <rect x="34" y="16" width="14" height="14" rx="3.5" fill="#7dd3fc" fill-opacity="0.88"/>
+  <rect x="16" y="34" width="14" height="14" rx="3.5" fill="#7dd3fc" fill-opacity="0.52"/>
+  <path d="M35 36L42 41L35 46" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 46H49" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round"/>
+</svg>
