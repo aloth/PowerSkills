@@ -8,7 +8,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?logo=windows&logoColor=white)](https://github.com/aloth/PowerSkills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-blue)](https://agentskills.io)
 
-![PowerSkills Windows Terminal Preview](docs/assets/social-preview.jpg)
+![PowerSkills Windows Terminal Preview](docs/assets/readme-preview.png)
 
 Windows capabilities for AI agents - Outlook, Edge browser, desktop automation, and shell commands as structured JSON skills. **[Project website](https://aloth.github.io/PowerSkills/)**
 
@@ -151,6 +151,7 @@ PowerSkills/
 │   ├── index.html           # GitHub Pages landing page
 │   └── assets/
 │       ├── logo.svg         # Project icon
+│       ├── readme-preview.png
 │       └── social-preview.jpg
 ├── skills/
 │   ├── outlook/
