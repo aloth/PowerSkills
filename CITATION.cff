@@ -6,8 +6,8 @@ authors:
   - family-names: Loth
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
-version: "0.2.0"
-date-released: "2026-07-02"
+version: "1.0.0"
+date-released: "2026-12-01"
 license: MIT
 repository-code: "https://github.com/aloth/PowerSkills"
 url: "https://github.com/aloth/PowerSkills"

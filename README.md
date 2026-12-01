@@ -10,7 +10,7 @@
 
 ![PowerSkills Hero](assets/powerskills-ai-agents-windows-powershell-automation.jpg)
 
-Windows capabilities for AI agents — Outlook, Edge browser, desktop automation, and shell commands as structured JSON skills.
+Windows capabilities for AI agents - Outlook, Edge browser, desktop automation, and shell commands as structured JSON skills. **[Project website](https://aloth.github.io/PowerSkills/)**
 
 > **If PowerSkills saves you time, please star the repository** so other people building agents on Windows find it. To reference it in a paper, see [Citation](#citation).
 
@@ -197,7 +197,7 @@ If you use PowerSkills in your work, please cite it. GitHub's "Cite this reposit
     author  = {Loth, Alexander},
     title   = {{PowerSkills}: Windows Capabilities for AI Agents},
     year    = {2026},
-    version = {0.2.0},
+    version = {1.0.0},
     url     = {https://github.com/aloth/PowerSkills}
 }
 ```
