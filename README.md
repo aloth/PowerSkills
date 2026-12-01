@@ -1,14 +1,14 @@
 # <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> PowerSkills
 
 [![CI](https://github.com/aloth/PowerSkills/actions/workflows/ci.yml/badge.svg)](https://github.com/aloth/PowerSkills/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715932.svg)](https://doi.org/10.5281/zenodo.24715932)
 [![License: MIT](https://img.shields.io/github/license/aloth/PowerSkills)](https://github.com/aloth/PowerSkills/blob/main/LICENSE)
 [![Release](https://img.shields.io/github/v/release/aloth/PowerSkills)](https://github.com/aloth/PowerSkills/releases)
 [![PowerShell 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-blue?logo=powershell&logoColor=white)](https://docs.microsoft.com/en-us/powershell/)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?logo=windows&logoColor=white)](https://github.com/aloth/PowerSkills)
-[![Stars](https://img.shields.io/github/stars/aloth/PowerSkills)](https://github.com/aloth/PowerSkills/stargazers)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-compatible-blue)](https://agentskills.io)
 
-![PowerSkills Hero](assets/powerskills-ai-agents-windows-powershell-automation.jpg)
+![PowerSkills Windows Terminal Preview](docs/assets/social-preview.jpg)
 
 Windows capabilities for AI agents - Outlook, Edge browser, desktop automation, and shell commands as structured JSON skills. **[Project website](https://aloth.github.io/PowerSkills/)**
 
@@ -147,8 +147,11 @@ PowerSkills/
 ├── config.json              # Configuration
 ├── lib/
 │   └── bootstrap.ps1        # Shared arg parsing & JSON output helpers
-├── assets/
-│   └── powerskills-ai-agents-windows-powershell-automation.jpg
+├── docs/
+│   ├── index.html           # GitHub Pages landing page
+│   └── assets/
+│       ├── logo.svg         # Project icon
+│       └── social-preview.jpg
 ├── skills/
 │   ├── outlook/
 │   │   ├── SKILL.md         # Agent-readable skill documentation
@@ -194,11 +197,13 @@ If you use PowerSkills in your work, please cite it. GitHub's "Cite this reposit
 
 ```bibtex
 @software{loth2026powerskills,
-    author  = {Loth, Alexander},
-    title   = {{PowerSkills}: Windows Capabilities for AI Agents},
-    year    = {2026},
-    version = {1.0.0},
-    url     = {https://github.com/aloth/PowerSkills}
+    author    = {Loth, Alexander},
+    title     = {{PowerSkills}: Windows Capabilities for AI Agents},
+    year      = {2026},
+    version   = {1.0.0},
+    publisher = {Zenodo},
+    doi       = {10.5281/zenodo.24715932},
+    url       = {https://doi.org/10.5281/zenodo.24715932}
 }
 ```
 

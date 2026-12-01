@@ -7,10 +7,18 @@ authors:
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
 version: "1.0.0"
+doi: "10.5281/zenodo.24715932"
 date-released: "2026-12-01"
 license: MIT
 repository-code: "https://github.com/aloth/PowerSkills"
 url: "https://github.com/aloth/PowerSkills"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24715932"
+    description: "Zenodo concept DOI (always resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24715933"
+    description: "Zenodo version DOI (v1.0.0, released 2026-12-01)"
 abstract: >
   A PowerShell toolkit exposing Windows and Microsoft 365 capabilities to AI agents as
   structured JSON: mail, calendar, Teams, SharePoint and OneDrive through Work IQ and
